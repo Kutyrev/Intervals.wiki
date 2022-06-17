@@ -17,8 +17,6 @@ anyone except as described in this Privacy Policy.
 
 All information in my Servive that
 will be retained on your device and is not collected by me in any way.
-The app does use third-party services that may collect
-information used to identify you.
 
 I want to inform you that whenever you
 use my Service, in a case of an error in the app
