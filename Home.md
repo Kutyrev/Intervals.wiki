@@ -15,7 +15,7 @@ anyone except as described in this Privacy Policy.
 
 ### Information Collection and Use
 
-All information in my Servive that
+All information in my Serviсe that
 will be retained on your device and is not collected by me in any way.
 
 I want to inform you that whenever you
